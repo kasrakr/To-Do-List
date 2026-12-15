@@ -81,40 +81,6 @@ You'll see the main menu with options.
 5. **Exit**
    - Terminates the application
 
-### Example Session
-
-\`\`\`\`
-Welcome To Kasra's ToDoList Management!
-Please Choose What You Want: 
-
-1.Add Task
-2.Show Task
-3.Remove Task
-4.Change Status
-5.Exit
-Choice: 1
-Please Enter your task name: Learn Python
-Enter your task's descriptions: Complete the course and build projects
-Please enter priority of your task :
-1.High    2.Mid    3.Low
-Choice: 1
-
-task successfully saved!
-
-Welcome To Kasra's ToDoList Management!
-Please Choose What You Want: 
-
-1.Add Task
-2.Show Task
-3.Remove Task
-4.Change Status
-5.Exit
-Choice: 2
-Your tasks: 
----------------------^--------------------
-0. Learn Python | Complete the course and build projects | High | Undone
-```
-
 ## Project Structure
 
 \`\`\`
